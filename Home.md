@@ -1,6 +1,6 @@
 # Singapore's Third Climate Change Study (V3) — Resource Hub
 
-A curated list of reference links for the CCRS third-generation (V3) regional climate projections for Singapore. Start with the background links if you are new to Singapore's climate, then move to the V3-specific resources.
+A curated list of reference links for V3. Start with the background links if you are new to Singapore's climate, then move to the V3-specific resources.
 
 ---
 
